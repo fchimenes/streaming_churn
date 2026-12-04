@@ -6,7 +6,7 @@ Este projeto analisa a base de clientes de um serviço de **streaming por assina
 
 
 📄 [Veja a análise no Jupyter Notebook]
-
+https://github.com/fchimenes/streaming_churn/blob/master/estatistica.ipynb
 
 ## 💼 Entendimento do Negócio
 
